@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DiseñoBienChido</string>
+    <string name="title_activity_splashactivity">splashactivity</string>
+    <string name="title_activity_splashactivity2">splashactivity2</string>
+</resources>
